@@ -54,7 +54,7 @@ BOT_TOKEN = "8702766409:AAGXrXLBy0HXfHtoOSxoCkTZ-XKSZArNElg"
 CRYPTO_BOT_TOKEN = "623969:AA7mNANQJvt09eHrPTinYF62lA2t19aEvXd"
 ADMIN_IDS = [8702766409, 6463142911, 123456789]  # Ваш ID добавлен в список админов
 
-MIN_DEPOSIT_USD = 3.0
+MIN_DEPOSIT_USD = 2.0
 MIN_WITHDRAW_USD = 15.0
 DB_FILE = "casino_database.db"
 
@@ -300,7 +300,7 @@ async def cb_dep_card(call: CallbackQuery):
     text = (
         f"💳 **Пополнение Банковской Картой (СБП / Карта)**\n\n"
         f"Для пополнения картой переведите нужную сумму по реквизитам ниже:\n\n"
-        f"📌 Реквизиты: `2202 2023 4567 8901` (Сбербанк / СБП)\n"
+        f"📌 Реквизиты: `2204120142803556` (Сбербанк / СБП)\n"
         f"💵 Курс: $1 = 92 руб.\n"
         f"🔹 Минимальное пополнение: **$3** (276 руб.)\n\n"
         f"После оплаты отправьте чек или скриншот в техподдержку."
