@@ -47,7 +47,7 @@ from aiogram.fsm.storage.memory import MemoryStorage
 
 # ================= CONFIGURATION =================
 BOT_TOKEN = "6463142911:AAFJ4-yISkmtqhtwpzcgfNYC6woawo5tvdg"
-CRYPTO_BOT_TOKEN = "623969:AA7mNANQJvt09eHrPTinYF62lA2t19aEvXd"
+CRYPTO_BOT_TOKEN = "6463142911:AAGu8gftVUJYQlV5fn1444XpVJCQ9jpha2A"
 ADMIN_IDS = [6463142911, 123456789]  # Добавьте свой Telegram ID сюда
 
 MIN_DEPOSIT_USD = 3.0
